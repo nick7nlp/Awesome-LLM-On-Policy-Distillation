@@ -15,7 +15,7 @@
   <a href="https://arxiv.org/abs/2604.00626"><strong>Read the survey</strong></a> &nbsp;·&nbsp; <a href="https://nick7nlp.github.io/OPDHub/"><strong>Explore OPDHub ↗</strong></a> &nbsp;·&nbsp; <a href="#browse-the-literature">Browse papers</a> &nbsp;·&nbsp; <a href="#citation">Cite</a>
 </p>
 
-<p align="center"><sub>397 entries · 144 with code · Updated&nbsp;2026&#8209;11&#8209;29</sub></p>
+<p align="center"><sub>398 entries · 144 with code · Updated&nbsp;2026&#8209;11&#8209;29</sub></p>
 
 A reading companion to **[A Survey of On-Policy Distillation for Large Language Models](https://arxiv.org/abs/2604.00626)**.
 
@@ -1314,7 +1314,7 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 
 <a id="mechanisms-failures-and-evaluation"></a>
 
-<details><summary><strong>Mechanisms, failures, and evaluation</strong>&nbsp;·&nbsp;50</summary>
+<details><summary><strong>Mechanisms, failures, and evaluation</strong>&nbsp;·&nbsp;51</summary>
 
 *What transfers, what fails, and why?*
 
@@ -1349,6 +1349,10 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 - **[Does On-Policy Distillation for Safety Pose Backdoor Risks?](https://arxiv.org/abs/2610.07654)**  
   <sub>2026-10-06 · Direct OPD</sub>  
   In tested safety-OPD setups, a backdoored teacher and a small number of triggered prompts can yield trigger-conditioned harmful behavior despite improved trigger-free safety; additional training and the choice of token-level KL update materially affect when that behavior appears, while reward clipping only delays it in some settings.
+
+- **[Rethinking Self-Distillation for Multi-Teacher Capability Merging](https://arxiv.org/abs/2610.04272)**  
+  <sub>2026-10-03 · Analysis</sub>  
+  Compares multi-teacher self-distillation from same-base RL expert teachers across SFT (teacher-trajectory NLL), Soft-KD (teacher-trajectory forward KL), Offline-MOPD (recorded teacher history with student-sampled current-turn prefix and token-level reverse KL), and MOPD (full student trajectories with token-level reverse KL) on a shared rejection-sampled prompt corpus with independently tuned hyperparameters. In the tested MIA and Agent³ setups across four 1.7B–8B models and eleven benchmarks, the four objectives reach similar accuracy while MOPD incurs substantially higher training compute; findings are scoped to same-base expert merging.
 
 - **[Divergence controls entropy in distillation](https://arxiv.org/abs/2610.03529)**  
   <sub>2026-10-02 · Hybrid OPD</sub>  
