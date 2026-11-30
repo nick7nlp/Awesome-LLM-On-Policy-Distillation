@@ -11285,6 +11285,34 @@
       "code_status": "No verified repository listed",
       "source_version": "arXiv:2611.26954v1; submitted 2026-11-20T01:08:12Z; updated 2026-11-20T01:08:12Z",
       "latest_version": "2611.26954v1"
+    },
+    {
+      "paper_id": "2610.04272",
+      "arxiv_id": "2610.04272",
+      "title": "Rethinking Self-Distillation for Multi-Teacher Capability Merging",
+      "authors": [
+        "Xie, Roy",
+        "Friedman, Dan",
+        "Nan, Feng",
+        "Huang, Yukun",
+        "Xu, Zhichao",
+        "Zhang, Chengjiu",
+        "Xu, Jun",
+        "Faruqui, Manaal",
+        "Rathod, Vivek",
+        "Dhingra, Bhuwan"
+      ],
+      "year": 2026,
+      "submitted": "2026-10-03",
+      "paper_url": "https://arxiv.org/abs/2610.04272",
+      "description": "Compares multi-teacher self-distillation from same-base RL expert teachers across SFT (teacher-trajectory NLL), Soft-KD (teacher-trajectory forward KL), Offline-MOPD (recorded teacher history with student-sampled current-turn prefix and token-level reverse KL), and MOPD (full student trajectories with token-level reverse KL) on a shared rejection-sampled prompt corpus with independently tuned hyperparameters. In the tested MIA and Agent³ setups across four 1.7B–8B models and eleven benchmarks, the four objectives reach similar accuracy while MOPD incurs substantially higher training compute; findings are scoped to same-base expert merging.",
+      "objective": "Controlled comparison of off-policy teacher-trajectory NLL (SFT) and forward KL (Soft-KD) against hybrid teacher-prefix reverse KL (Offline-MOPD) and full student-rollout token-level reverse KL (MOPD) from same-base RL expert teachers.",
+      "mechanism": "analysis",
+      "home": "8",
+      "code_urls": [],
+      "code_status": "Repository announced; implementation not yet released",
+      "source_version": "[Submitted on 3 Oct 2026]",
+      "latest_version": "2610.04272v1"
     }
   ]
 }
