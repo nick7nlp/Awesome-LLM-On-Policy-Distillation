@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_updated_on": "2026-12-07",
-  "catalog_sha256": "f95fe8b26920aab888f405807219d2e46407fa341f13eb078c830547ac9ddcf7",
+  "catalog_sha256": "471f499730b27c9592adf574faa8ce731a1c8d090d6b2b596b6cc8ca5c7253b1",
   "source": "catalog.json",
   "total_entries": 402,
   "counting_unit": "One unique catalog entry; one home topic and one role per entry.",
@@ -54,14 +54,14 @@
     {
       "key": "direct_opd",
       "label": "Direct OPD",
-      "count": 178,
-      "percent": 44.2786
+      "count": 177,
+      "percent": 44.0299
     },
     {
       "key": "hybrid_opd",
       "label": "Hybrid OPD",
-      "count": 127,
-      "percent": 31.592
+      "count": 128,
+      "percent": 31.8408
     },
     {
       "key": "analysis",
