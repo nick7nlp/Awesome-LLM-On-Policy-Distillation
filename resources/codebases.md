@@ -2,7 +2,7 @@
 
 [Catalog](../README.md) · [Contributing](../CONTRIBUTING.md)
 
-Updated 2026-11-29. Implementations and resources associated with papers in the catalog. Unofficial reproductions are identified explicitly. Features and release completeness vary by repository.
+Updated 2026-12-07. Implementations and resources associated with papers in the catalog. Unofficial reproductions are identified explicitly. Features and release completeness vary by repository.
 
 | Paper | Repository |
 |---|---|
@@ -15,12 +15,14 @@ Updated 2026-11-29. Implementations and resources associated with papers in the 
 | [Distilling Visual Agents from Limited Interaction Experience](https://arxiv.org/abs/2611.28618) | [elated-sawyer/visual-agent-distillation](https://github.com/elated-sawyer/visual-agent-distillation) |
 | [Distillation with Errors: Sparse Unbiased Backpropagation for Knowledge Distillation](https://arxiv.org/abs/2611.27131) | [dwe-lab/DWE](https://github.com/dwe-lab/DWE) |
 | [When Students Fail to Learn from Teachers: Learning Dynamics of On-Policy Distillation](https://arxiv.org/abs/2611.27125) | [zhangxinnan123/learning-dynamic-opd](https://github.com/zhangxinnan123/learning-dynamic-opd) |
+| [Learning from Interaction Experience via Localized Context Distillation](https://arxiv.org/abs/2610.21427) | [zz-haooo/LoCD](https://github.com/zz-haooo/LoCD) |
 | [Distilling Routed 3D Privilege for Spatial Reasoning in Vision-Language Models](https://arxiv.org/abs/2610.12355) | [ZJU-REAL/GPD](https://github.com/ZJU-REAL/GPD) |
 | [Why On-Policy Distillation Sometimes Fails: Vanishing Learning Signals](https://arxiv.org/abs/2610.11247) | [leizhao7/opd-learning-signals](https://github.com/leizhao7/opd-learning-signals) |
 | [Composing What Each Teacher Learned: Delta Distillation for Multi-Teacher On-Policy Learning](https://arxiv.org/abs/2610.10460) | [HJSang/Delta-MOPD](https://github.com/HJSang/Delta-MOPD) |
 | [Sharpen Without Search: On-Policy Distillation of Sequence-Level Power Distribution](https://arxiv.org/abs/2610.06804) | [ArminAzizi98/OPPD](https://github.com/ArminAzizi98/OPPD) |
 | [Language Models that Play Chess and Explain Their Moves](https://arxiv.org/abs/2610.03695) | [queen-project/queen](https://github.com/queen-project/queen) |
 | [Gains and Collapse in On-Policy Distillation:A Reinforcement Learning Perspective](https://arxiv.org/abs/2610.03185) | [HancCui/opd_hacking](https://github.com/HancCui/opd_hacking) |
+| [UOPD: Uncertainty-Aware Intervention for On-Policy Distillation of Multi-Turn Agents](https://arxiv.org/abs/2609.34036) | [onepounchman/UOPD](https://github.com/onepounchman/UOPD) |
 | [LastOPD: Taming Collapse in Latent On-Policy Distillation](https://arxiv.org/abs/2609.28845) | [Muyiiiii/LastOPD](https://github.com/Muyiiiii/LastOPD) |
 | [Counterfactual Constraint-Conditioned On-Policy Distillation for Multi-Constraint Instruction Following](https://arxiv.org/abs/2609.27421) | [zhengyanzhao1997/cc-opd](https://github.com/zhengyanzhao1997/cc-opd) |
 | [1% of Tokens Can Be Enough: On Gradient Estimation in On-Policy Distillation](https://arxiv.org/abs/2609.24432) | [BruceSheng1202/IER-OPD](https://github.com/BruceSheng1202/IER-OPD) |
@@ -61,6 +63,7 @@ Updated 2026-11-29. Implementations and resources associated with papers in the 
 | [Behavior Cloning is Not All You Need: The Optimality of On-Policy Distillation for Noisy Expert Feedback](https://arxiv.org/abs/2606.30923) | [plau666/NAIL](https://github.com/plau666/NAIL) |
 | [UCOB: Learning to Utilize and Evolve Agentic Skills via Credit-Aware On-Policy Bidirectional Self-Distillation](https://arxiv.org/abs/2606.29502) | [TU2021/UCOB](https://github.com/TU2021/UCOB) |
 | [AsyncOPD: How Stale Can On-Policy Distillation Be?](https://arxiv.org/abs/2606.24143) | [furiosa-ai/async-opd](https://github.com/furiosa-ai/async-opd) |
+| [Learning from the Self-future: On-policy Self-distillation for dLLMs](https://arxiv.org/abs/2606.18195) | [xingzhejun/d-opsd-code](https://github.com/xingzhejun/d-opsd-code) |
 | [PowerOPD: Stabilizing On-Policy Distillation with Bounded Power Transformation](https://arxiv.org/abs/2606.17199) | [EIT-NLP/PowerOPD](https://github.com/EIT-NLP/PowerOPD) |
 | [Dense Supervision, Sparse Updates: On the Sparsity and Geometry of On-Policy Distillation](https://arxiv.org/abs/2606.13657) | [SydCS/OPD-Param-Analysis](https://github.com/SydCS/OPD-Param-Analysis) |
 | [RLCSD: Reinforcement Learning with Contrastive On-Policy Self-Distillation](https://arxiv.org/abs/2606.11709) | [THU-BPM/RLCSD](https://github.com/THU-BPM/RLCSD) |

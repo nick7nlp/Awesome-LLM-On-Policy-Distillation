@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "catalog_updated_on": "2026-11-29",
-  "catalog_sha256": "8f29919822505273dfe06f306f0678ac28bcb787407f248c399c213a62b0fa0b",
+  "catalog_updated_on": "2026-12-07",
+  "catalog_sha256": "f95fe8b26920aab888f405807219d2e46407fa341f13eb078c830547ac9ddcf7",
   "source": "catalog.json",
-  "total_entries": 397,
+  "total_entries": 402,
   "counting_unit": "One unique catalog entry; one home topic and one role per entry.",
   "role_note": "Roles describe a paper's place in the collection, not mathematical loss classes.",
   "topics": [
@@ -11,93 +11,93 @@
       "key": "4",
       "label": "Objectives and update rules",
       "count": 67,
-      "percent": 16.8766
+      "percent": 16.6667
     },
     {
       "key": "5",
       "label": "Teacher and supervision construction",
-      "count": 114,
-      "percent": 28.7154
+      "count": 115,
+      "percent": 28.607
     },
     {
       "key": "6",
       "label": "Data and training dynamics",
       "count": 75,
-      "percent": 18.8917
+      "percent": 18.6567
     },
     {
       "key": "7",
       "label": "Agentic and multi-turn distillation",
-      "count": 45,
-      "percent": 11.335
+      "count": 47,
+      "percent": 11.6915
     },
     {
       "key": "8",
       "label": "Mechanisms, failures, and evaluation",
-      "count": 50,
-      "percent": 12.5945
+      "count": 52,
+      "percent": 12.9353
     },
     {
       "key": "9",
       "label": "Applications and systems",
       "count": 26,
-      "percent": 6.5491
+      "percent": 6.4677
     },
     {
       "key": "background",
       "label": "Foundations and related background",
       "count": 20,
-      "percent": 5.0378
+      "percent": 4.9751
     }
   ],
   "roles": [
     {
       "key": "direct_opd",
       "label": "Direct OPD",
-      "count": 177,
-      "percent": 44.5844
+      "count": 178,
+      "percent": 44.2786
     },
     {
       "key": "hybrid_opd",
       "label": "Hybrid OPD",
-      "count": 124,
-      "percent": 31.2343
+      "count": 127,
+      "percent": 31.592
     },
     {
       "key": "analysis",
       "label": "Analysis",
-      "count": 57,
-      "percent": 14.3577
+      "count": 58,
+      "percent": 14.4279
     },
     {
       "key": "background",
       "label": "Background",
       "count": 19,
-      "percent": 4.7859
+      "percent": 4.7264
     },
     {
       "key": "teacher_mediated_rl",
       "label": "Teacher-mediated RL",
       "count": 8,
-      "percent": 2.0151
+      "percent": 1.99
     },
     {
       "key": "application",
       "label": "Application / system report",
       "count": 9,
-      "percent": 2.267
+      "percent": 2.2388
     },
     {
       "key": "offline_distillation",
       "label": "Offline comparator",
       "count": 2,
-      "percent": 0.5038
+      "percent": 0.4975
     },
     {
       "key": "interactive_imitation",
       "label": "Interactive imitation",
       "count": 1,
-      "percent": 0.2519
+      "percent": 0.2488
     }
   ],
   "timeline": {
@@ -106,7 +106,7 @@
     "scope": "Entries in this collection, including foundations and related background.",
     "latest_first_release": "2026-11-25",
     "year": 2026,
-    "entries_in_year": 357,
+    "entries_in_year": 362,
     "entries_before_year": 40,
     "annual": [
       {
@@ -139,7 +139,7 @@
       },
       {
         "year": 2026,
-        "count": 357
+        "count": 362
       }
     ],
     "monthly": [
@@ -170,7 +170,7 @@
       },
       {
         "month": "2026-06",
-        "count": 39,
+        "count": 40,
         "calendar_month_complete": true
       },
       {
@@ -185,17 +185,22 @@
       },
       {
         "month": "2026-09",
-        "count": 44,
+        "count": 45,
         "calendar_month_complete": true
       },
       {
         "month": "2026-10",
-        "count": 39,
+        "count": 42,
         "calendar_month_complete": true
       },
       {
         "month": "2026-11",
         "count": 35,
+        "calendar_month_complete": true
+      },
+      {
+        "month": "2026-12",
+        "count": 0,
         "calendar_month_complete": false
       }
     ],

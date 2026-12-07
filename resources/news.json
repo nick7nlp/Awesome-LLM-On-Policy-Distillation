@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2026-12-07",
+      "text": "Added five community-recommended papers: LoCD, Rethinking Self-Distillation, MultiAgent-OPD, UOPD, and d-OPSD. The collection now contains 402 entries, covering localized correction, expert merging, agent intervention, and diffusion-language-model self-distillation.",
+      "label": "Explore the collection",
+      "url": "https://nick7nlp.github.io/OPDHub/"
+    },
+    {
       "date": "2026-11-27",
       "text": "Added 35 papers on multi-teacher and multimodal distillation, agent replay, capability retention, and learning dynamics. The collection now contains 397 entries, with updated topic charts and repository links.",
       "label": "Explore the latest papers",
