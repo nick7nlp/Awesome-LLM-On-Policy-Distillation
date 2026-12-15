@@ -12,7 +12,7 @@
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -353,8 +353,8 @@ z
    <g id="patch_21">
     <path d="M 788.789508 335.988 
 L 813.009836 335.988 
-L 813.009836 335.988 
-L 788.789508 335.988 
+L 813.009836 333.838723 
+L 788.789508 333.838723 
 z
 " clip-path="url(#pfeda384738)" style="fill: url(#h19b547f109); stroke: #b19159; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
@@ -397,7 +397,7 @@ L 825.12 335.988
     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #294a3d" x="760.532459" y="253.639791" transform="rotate(-0 760.532459 253.639791)">35</text>
    </g>
    <g id="text_43">
-    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #294a3d" x="800.899672" y="328.864471" transform="rotate(-0 800.899672 328.864471)">0</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #294a3d" x="800.899672" y="326.715195" transform="rotate(-0 800.899672 326.715195)">1</text>
    </g>
   </g>
   <g id="line2d_21">
@@ -417,7 +417,7 @@ L 825.12 392.2056
    <text style="font-size: 25px; font-family: 'DejaVu Serif'; text-anchor: start; fill: #294a3d" x="38.88" y="59.7312" transform="rotate(-0 38.88 59.7312)">When the papers first appeared</text>
   </g>
   <g id="text_46">
-   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637165" x="38.88" y="86.0832" transform="rotate(-0 38.88 86.0832)">362 entries first released in 2026  ·  40 earlier entries  ·  402 in total</text>
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637165" x="38.88" y="86.0832" transform="rotate(-0 38.88 86.0832)">363 entries first released in 2026  ·  40 earlier entries  ·  403 in total</text>
   </g>
   <g id="text_47">
    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #294a3d" x="54.432" y="112.4352" transform="rotate(-0 54.432 112.4352)">Earlier years · 40 entries</text>
@@ -429,13 +429,13 @@ L 825.12 392.2056
    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637165" x="54.432" y="369.3672" transform="rotate(-0 54.432 369.3672)">First public release, not date added to the collection. Annual and monthly panels use separate scales.</text>
   </g>
   <g id="text_50">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637165" x="38.88" y="409.7736" transform="rotate(-0 38.88 409.7736)">* December is incomplete. Latest first-release date in the catalog: 2026-11-25.</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637165" x="38.88" y="409.7736" transform="rotate(-0 38.88 409.7736)">* December is incomplete. Latest first-release date in the catalog: 2026-12-06.</text>
   </g>
   <g id="text_51">
    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637165" x="38.88" y="425.1456" transform="rotate(-0 38.88 425.1456)">Counts describe this collection, including related background.  ·  Source: public catalog</text>
   </g>
   <g id="text_52">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #637165" x="825.12" y="425.1456" transform="rotate(-0 825.12 425.1456)">2026-12-07</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #637165" x="825.12" y="425.1456" transform="rotate(-0 825.12 425.1456)">2026-12-15</text>
   </g>
  </g>
  <defs>

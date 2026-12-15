@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-15",
   "coverage_through": "2026-11",
   "description": "A reading collection of language-model distillation methods, analyses, applications, and related foundations.",
   "papers": [
@@ -11424,6 +11424,32 @@
       "code_status": "Official implementation",
       "source_version": "2606.18195v3",
       "latest_version": "2606.18195v3"
+    },
+    {
+      "paper_id": "2612.09310",
+      "arxiv_id": "2612.09310",
+      "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+      "authors": [
+        "Chengxiang Huang",
+        "Haopeng Zhang",
+        "Rui Dai",
+        "Kaikui Liu",
+        "Xiangxiang Chu",
+        "Piotr Koniusz"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-06",
+      "paper_url": "https://arxiv.org/abs/2612.09310",
+      "description": "The student samples completions and an EMA teacher with access to a verified answer scores the same prefixes. ECOS projects an extrapolated target only when its estimated effect on completion entropy falls below a teacher-relative bound.",
+      "objective": "Token-level forward KL from the calibrated target to the student, subject to a per-completion bound on a first-order estimate of entropy change.",
+      "mechanism": "direct_opd",
+      "home": "4",
+      "code_urls": [
+        "https://github.com/AMAP-ML/ECOS"
+      ],
+      "code_status": "Official implementation",
+      "source_version": "2612.09310v1",
+      "latest_version": "2612.09310v1"
     }
   ]
 }

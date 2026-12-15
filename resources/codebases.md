@@ -2,10 +2,11 @@
 
 [Catalog](../README.md) · [Contributing](../CONTRIBUTING.md)
 
-Updated 2026-12-07. Implementations and resources associated with papers in the catalog. Unofficial reproductions are identified explicitly. Features and release completeness vary by repository.
+Updated 2026-12-15. Implementations and resources associated with papers in the catalog. Unofficial reproductions are identified explicitly. Features and release completeness vary by repository.
 
 | Paper | Repository |
 |---|---|
+| [ECOS: Exploration-Calibrated On-Policy Self-Distillation](https://arxiv.org/abs/2612.09310) | [AMAP-ML/ECOS](https://github.com/AMAP-ML/ECOS) |
 | [Seeing the Right Context: Grounded On-Policy Distillation for Remote Sensing](https://arxiv.org/abs/2611.34700) | [YeeCharm/GeOPD](https://github.com/YeeCharm/GeOPD) |
 | [Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists](https://arxiv.org/abs/2611.34397) | [AmberHeart/Uni-MOPD](https://github.com/AmberHeart/Uni-MOPD) |
 | [GRAPE-Bench: When Vision Degrades, Does Video Reasoning Hold?](https://arxiv.org/abs/2611.33020) | [zhangce01/GRAPE-Bench](https://github.com/zhangce01/GRAPE-Bench) |

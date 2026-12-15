@@ -6,6 +6,7 @@ Descriptions below distinguish targets, gradients and sampling. A paper can use 
 
 | Paper | Objective or feedback | Role |
 |---|---|---|
+| [ECOS: Exploration-Calibrated On-Policy Self-Distillation](https://arxiv.org/abs/2612.09310) | Token-level forward KL from the calibrated target to the student, subject to a per-completion bound on a first-order estimate of entropy change. | Direct OPD |
 | [Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents](https://arxiv.org/abs/2611.34756) | Teacher-guided updates on current-student responses, with confidence gating and evidence-based replay allocation. | Direct OPD |
 | [Seeing the Right Context: Grounded On-Policy Distillation for Remote Sensing](https://arxiv.org/abs/2611.34700) | Visual-evidence alignment weighting and contrastive teacher supervision on student-generated responses. | Direct OPD |
 | [Tune for Retention, Not Just Gain: SFT Forgets Far Less than You Think](https://arxiv.org/abs/2611.34579) | Forward-KL self-distillation evaluated against SFT under joint adaptation and retention tuning. | Analysis |
