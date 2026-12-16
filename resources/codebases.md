@@ -6,18 +6,31 @@ Updated 2026-12-15. Implementations and resources associated with papers in the 
 
 | Paper | Repository |
 |---|---|
+| [MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation](https://arxiv.org/abs/2612.17933) | [jimmylihui/MinCPSD](https://github.com/jimmylihui/MinCPSD) |
+| [The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient](https://arxiv.org/abs/2612.17722) | [MasterZhou1/posttrain-arithmetic](https://github.com/MasterZhou1/posttrain-arithmetic) |
+| [StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](https://arxiv.org/abs/2612.11333) | [Alexios-hub/StreamAPD](https://github.com/Alexios-hub/StreamAPD) |
+| [Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation](https://arxiv.org/abs/2612.11322) | [Jmh0527/Not-All-Teachers-Are-Reachable](https://github.com/Jmh0527/Not-All-Teachers-Are-Reachable) |
+| [Meta-Learning for Token-level Visual Evidence Selection in On-Policy Self-Distillation](https://arxiv.org/abs/2612.10933) | [ECNU-RAIL/TROVE](https://github.com/ECNU-RAIL/TROVE) |
+| [LinkEdit: Linking Edited Facts with Internal Beliefs for Knowledge Editing](https://arxiv.org/abs/2612.09853) | [WeiWu2025/LinkEdit](https://github.com/WeiWu2025/LinkEdit) |
 | [ECOS: Exploration-Calibrated On-Policy Self-Distillation](https://arxiv.org/abs/2612.09310) | [AMAP-ML/ECOS](https://github.com/AMAP-ML/ECOS) |
+| [Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning](https://arxiv.org/abs/2612.08430) | [RicharMd/TRSD](https://github.com/RicharMd/TRSD) |
+| [CoFE: Advancing Visual Document Understanding with Coarse-plus-Fine Encoding in Multimodal Large Language Models](https://arxiv.org/abs/2612.08174) | [Xigmoid/CoFE](https://github.com/Xigmoid/CoFE) |
+| [Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts](https://arxiv.org/abs/2612.07748) | [dwe-lab/DWC](https://github.com/dwe-lab/DWC) |
+| [MedKAD: Knowledge-Aligned On-Policy Distillation for Medical Visual Question Answering](https://arxiv.org/abs/2612.07145) | [yunhang8658/MedKAD](https://github.com/yunhang8658/MedKAD) |
+| [Unifying Expert Distillation for Multimodal Understanding and Generation](https://arxiv.org/abs/2612.06875) | [Lqf-HFNJU/IRIS-OPD](https://github.com/Lqf-HFNJU/IRIS-OPD) |
+| [On-Policy Distillation for Compact VLM Planners in Physical Harnesses](https://arxiv.org/abs/2612.03077) | [LilRodriguez/opd4phyAgent](https://github.com/LilRodriguez/opd4phyAgent) |
+| [RAVO: Reliability-Aware Visual On-Policy Distillation](https://arxiv.org/abs/2612.00724) | [waynechu1021/RAVO](https://github.com/waynechu1021/RAVO) |
+| [Zero-Data On-Policy Self-Evolution of Large Language Models](https://arxiv.org/abs/2612.00577) | [GasolSun36/OPSE](https://github.com/GasolSun36/OPSE) |
+| [Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation](https://arxiv.org/abs/2611.40408) | [namespace-ERI/FrontierSD](https://github.com/namespace-ERI/FrontierSD) |
+| [Privileged Teachers Were Never About Teaching Knowledge:They Were Thinking Switches All Along](https://arxiv.org/abs/2611.38946) | [qiangqiang-he/thinking-switches](https://github.com/qiangqiang-he/thinking-switches) |
 | [Seeing the Right Context: Grounded On-Policy Distillation for Remote Sensing](https://arxiv.org/abs/2611.34700) | [YeeCharm/GeOPD](https://github.com/YeeCharm/GeOPD) |
 | [Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists](https://arxiv.org/abs/2611.34397) | [AmberHeart/Uni-MOPD](https://github.com/AmberHeart/Uni-MOPD) |
-| [GRAPE-Bench: When Vision Degrades, Does Video Reasoning Hold?](https://arxiv.org/abs/2611.33020) | [zhangce01/GRAPE-Bench](https://github.com/zhangce01/GRAPE-Bench) |
 | [STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation](https://arxiv.org/abs/2611.32472) | [xiaolingdudu/STAR](https://github.com/xiaolingdudu/STAR) |
 | [DiCT: Teaching X-ray Vision-Language Models to Reason via Imagining CT](https://arxiv.org/abs/2611.32344) | [HongYep/DiCT](https://github.com/HongYep/DiCT) |
-| [WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce](https://arxiv.org/abs/2611.30662) | [Tencent/WeMM-Ecom](https://github.com/Tencent/WeMM-Ecom) |
 | [Distilling Visual Agents from Limited Interaction Experience](https://arxiv.org/abs/2611.28618) | [elated-sawyer/visual-agent-distillation](https://github.com/elated-sawyer/visual-agent-distillation) |
 | [Distillation with Errors: Sparse Unbiased Backpropagation for Knowledge Distillation](https://arxiv.org/abs/2611.27131) | [dwe-lab/DWE](https://github.com/dwe-lab/DWE) |
 | [When Students Fail to Learn from Teachers: Learning Dynamics of On-Policy Distillation](https://arxiv.org/abs/2611.27125) | [zhangxinnan123/learning-dynamic-opd](https://github.com/zhangxinnan123/learning-dynamic-opd) |
 | [Learning from Interaction Experience via Localized Context Distillation](https://arxiv.org/abs/2610.21427) | [zz-haooo/LoCD](https://github.com/zz-haooo/LoCD) |
-| [Distilling Routed 3D Privilege for Spatial Reasoning in Vision-Language Models](https://arxiv.org/abs/2610.12355) | [ZJU-REAL/GPD](https://github.com/ZJU-REAL/GPD) |
 | [Why On-Policy Distillation Sometimes Fails: Vanishing Learning Signals](https://arxiv.org/abs/2610.11247) | [leizhao7/opd-learning-signals](https://github.com/leizhao7/opd-learning-signals) |
 | [Composing What Each Teacher Learned: Delta Distillation for Multi-Teacher On-Policy Learning](https://arxiv.org/abs/2610.10460) | [HJSang/Delta-MOPD](https://github.com/HJSang/Delta-MOPD) |
 | [Sharpen Without Search: On-Policy Distillation of Sequence-Level Power Distribution](https://arxiv.org/abs/2610.06804) | [ArminAzizi98/OPPD](https://github.com/ArminAzizi98/OPPD) |
@@ -41,7 +54,6 @@ Updated 2026-12-15. Implementations and resources associated with papers in the 
 | [Towards Understanding On-Policy Distillation through the Lens of Test-Time Scaling](https://arxiv.org/abs/2608.11829) | [Geraldxm/opd-test-time-scaling](https://github.com/Geraldxm/opd-test-time-scaling) |
 | [Mismatch Matters: On-Policy Distillation Beyond Token Agreement](https://arxiv.org/abs/2608.09836) | [yzc-666/TIDE](https://github.com/yzc-666/TIDE) |
 | [Privileged Solutions or Context-Induced Teacher Behavior? Dissecting On-Policy Self-Distillation](https://arxiv.org/abs/2608.09228) | [MBZUAI-reasoninglab/OP2SD](https://github.com/MBZUAI-reasoninglab/OP2SD) |
-| [Matching Supervision to the Student's Learning Capacity: A Unified Framework for On-Policy Self-Distillation](https://arxiv.org/abs/2608.08176) | [lauvlalala/USD](https://github.com/lauvlalala/USD) |
 | [Trajectory-Relative Hindsight Distillation for Agentic Reinforcement Learning](https://arxiv.org/abs/2608.07371) | [Chihaya-Anon-chan/TRIAL](https://github.com/Chihaya-Anon-chan/TRIAL) |
 | [MemOPD: On-Policy Distillation through Memory State Alignment for Long-Horizon Agents](https://arxiv.org/abs/2608.07068) | [TPssp/MemOPD](https://github.com/TPssp/MemOPD) |
 | [OPD-V: Visual On-Policy Self-Distillation with Modality Balance](https://arxiv.org/abs/2608.05131) | [aniri15/OPD-V](https://github.com/aniri15/OPD-V) |
@@ -60,7 +72,6 @@ Updated 2026-12-15. Implementations and resources associated with papers in the 
 | [When Top-K Misses the Decision: Tool-Call Drift in Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2607.07050) | [shen-jiabin/decision-support-opd](https://github.com/shen-jiabin/decision-support-opd) |
 | [dOPSD: On-Policy Self-Distillation for Diffusion Language Models](https://arxiv.org/abs/2607.04428) | [tuandattt/dOPSD](https://github.com/tuandattt/dOPSD) |
 | [UI-MOPD: Multi-Platform On-Policy Distillation for Unified GUI Agents](https://arxiv.org/abs/2607.04425) | [EliSpectre/UI-MOPD](https://github.com/EliSpectre/UI-MOPD) |
-| [Reward-Gated On-Policy Distillation](https://arxiv.org/abs/2607.04037) | [UoC-tail/RG-OPD](https://github.com/UoC-tail/RG-OPD) |
 | [Behavior Cloning is Not All You Need: The Optimality of On-Policy Distillation for Noisy Expert Feedback](https://arxiv.org/abs/2606.30923) | [plau666/NAIL](https://github.com/plau666/NAIL) |
 | [UCOB: Learning to Utilize and Evolve Agentic Skills via Credit-Aware On-Policy Bidirectional Self-Distillation](https://arxiv.org/abs/2606.29502) | [TU2021/UCOB](https://github.com/TU2021/UCOB) |
 | [AsyncOPD: How Stale Can On-Policy Distillation Be?](https://arxiv.org/abs/2606.24143) | [furiosa-ai/async-opd](https://github.com/furiosa-ai/async-opd) |
@@ -68,7 +79,6 @@ Updated 2026-12-15. Implementations and resources associated with papers in the 
 | [PowerOPD: Stabilizing On-Policy Distillation with Bounded Power Transformation](https://arxiv.org/abs/2606.17199) | [EIT-NLP/PowerOPD](https://github.com/EIT-NLP/PowerOPD) |
 | [Dense Supervision, Sparse Updates: On the Sparsity and Geometry of On-Policy Distillation](https://arxiv.org/abs/2606.13657) | [SydCS/OPD-Param-Analysis](https://github.com/SydCS/OPD-Param-Analysis) |
 | [RLCSD: Reinforcement Learning with Contrastive On-Policy Self-Distillation](https://arxiv.org/abs/2606.11709) | [THU-BPM/RLCSD](https://github.com/THU-BPM/RLCSD) |
-| [Breaking the Tokenizer Barrier: On-Policy Distillation across Model Families](https://arxiv.org/abs/2606.09456) | [ivanniu/On-Policy-Distill](https://github.com/ivanniu/On-Policy-Distill) |
 | [Trajectory-Refined Distillation](https://arxiv.org/abs/2606.08432) | [louieworth/trd](https://github.com/louieworth/trd) |
 | [Data-Efficient Autoregressive-to-Diffusion Language Models via On-Policy Distillation](https://arxiv.org/abs/2606.06712) | [divelab/OPDLM](https://github.com/divelab/OPDLM) |
 | [Learning Visual Spatial Planning from Symbolic State via Modality-Gap-Aware Self-Distillation](https://arxiv.org/abs/2606.06076) | [Oranger-l/MGSD](https://github.com/Oranger-l/MGSD) |
@@ -79,7 +89,6 @@ Updated 2026-12-15. Implementations and resources associated with papers in the 
 | [World Models Meet Language Models: On the Complementarity of Concrete and Abstract Reasoning](https://arxiv.org/abs/2606.03603) | [yczhou001/PF-OPSD](https://github.com/yczhou001/PF-OPSD) |
 | [Filter, Then Reweight: Rethinking Optimization Granularity in On-Policy Distillation](https://arxiv.org/abs/2606.02684) | [YuYingLi0/FiRe-OPD](https://github.com/YuYingLi0/FiRe-OPD) |
 | [CoMAP: Co-Evolving World Models and Agent Policies for LLM Agents](https://arxiv.org/abs/2606.02372) | [loyiv/CoMAP](https://github.com/loyiv/CoMAP) |
-| [Weak Critics Make Strong Learners: On-Policy Critique Distillation for Scalable Oversight](https://arxiv.org/abs/2606.00424) | [jiakanglee/OPCD-Weak_critiques_strong](https://github.com/jiakanglee/OPCD-Weak_critiques_strong) |
 | [Your Teacher Can't Help You Here: Combating Supervision Fidelity Decay in On-Policy Distillation](https://arxiv.org/abs/2605.30833) | [zui-jiang/LGR](https://github.com/zui-jiang/LGR) |
 | [Skill-Conditioned Gated Self-Distillation for LLM Reasoning](https://arxiv.org/abs/2605.28791) | [walawalagoose/SGSD](https://github.com/walawalagoose/SGSD) |
 | [Beyond Imitation: Reflective On-Policy Self-Distillation for LLM Reasoning](https://arxiv.org/abs/2605.28014) | [ZiqiZhao1/ROSD](https://github.com/ZiqiZhao1/ROSD) |
@@ -126,7 +135,6 @@ Updated 2026-12-15. Implementations and resources associated with papers in the 
 | [Explain in Your Own Words: Improving Reasoning via Token-Selective Dual Knowledge Distillation](https://arxiv.org/abs/2603.13260) | [kmswin1/TSD-KD](https://github.com/kmswin1/TSD-KD) |
 | [Towards On-Policy SFT: Distribution Discriminant Theory and its Applications in LLM Training](https://arxiv.org/abs/2602.12222) | [zhangmiaosen2000/Towards-On-Policy-SFT](https://github.com/zhangmiaosen2000/Towards-On-Policy-SFT) |
 | [Learning beyond Teacher: Generalized On-Policy Distillation with Reward Extrapolation](https://arxiv.org/abs/2602.12125) | [RUCBM/G-OPD](https://github.com/RUCBM/G-OPD) |
-| [Multi-Token Prediction via Self-Distillation](https://arxiv.org/abs/2602.06019) | [jwkirchenbauer/mtp-lm](https://github.com/jwkirchenbauer/mtp-lm) |
 | [Making Expert Reasoning Learnable with Self-Distillation](https://arxiv.org/abs/2602.02405) | [ethanm88/DAIL](https://github.com/ethanm88/DAIL) |
 | [Reinforcement Learning via Self-Distillation](https://arxiv.org/abs/2601.20802) | [lasgroup/SDPO](https://github.com/lasgroup/SDPO) |
 | [Self-Distillation Enables Continual Learning](https://arxiv.org/abs/2601.19897) | [idanshen/Self-Distillation](https://github.com/idanshen/Self-Distillation) |

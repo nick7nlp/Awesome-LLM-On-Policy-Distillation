@@ -2,6 +2,10 @@
 
 Survey releases and public catalog updates.
 
+## 2026-12-15
+
+The collection now covers 464 entries, including 155 with code links. Recent additions examine teacher reliability, multimodal supervision, agent intervention, training dynamics, and capability transfer. [Explore the collection](https://nick7nlp.github.io/OPDHub/)
+
 ## 2026-12-07
 
 Added five community-recommended papers: LoCD, Rethinking Self-Distillation, MultiAgent-OPD, UOPD, and d-OPSD. The collection now contains 402 entries, covering localized correction, expert merging, agent intervention, and diffusion-language-model self-distillation. [Explore the collection](https://nick7nlp.github.io/OPDHub/)
