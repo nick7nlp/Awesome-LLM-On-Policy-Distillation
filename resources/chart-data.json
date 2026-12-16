@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_updated_on": "2026-12-15",
-  "catalog_sha256": "30dc6fdf9a1c85f535fe6610ccea83d632797dfa17877b1bbcda0c4103ebb6d3",
+  "catalog_sha256": "d07d29c3c53aa20fc0fe52113df53f79e312e84fbe9e13f80560856569c60725",
   "source": "catalog.json",
   "total_entries": 464,
   "counting_unit": "One unique catalog entry; one home topic and one role per entry.",

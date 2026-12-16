@@ -15,7 +15,7 @@
   <a href="https://arxiv.org/abs/2604.00626"><strong>Read the survey</strong></a> &nbsp;·&nbsp; <a href="https://nick7nlp.github.io/OPDHub/"><strong>Explore OPDHub ↗</strong></a> &nbsp;·&nbsp; <a href="#browse-the-literature">Browse papers</a> &nbsp;·&nbsp; <a href="#citation">Cite</a>
 </p>
 
-<p align="center"><sub>464 entries · 155 with code · Updated&nbsp;2026&#8209;12&#8209;15</sub></p>
+<p align="center"><sub>464 entries · 156 with code · Updated&nbsp;2026&#8209;12&#8209;15</sub></p>
 
 A reading companion to **[A Survey of On-Policy Distillation for Large Language Models](https://arxiv.org/abs/2604.00626)**.
 
@@ -75,7 +75,7 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
   Cox-OPD models how long a trajectory remains viable and uses a hazard estimate to allocate credit over time.
 
 - **[ECOS: Exploration-Calibrated On-Policy Self-Distillation](https://arxiv.org/abs/2612.09310)**  
-  <sub>2026-12-06 · Direct OPD</sub>  
+  <sub>2026-12-06 · Direct OPD · [Code](https://github.com/AMAP-ML/ECOS)</sub>  
   ECOS studies how extrapolating the teaching reward can concentrate the policy too quickly.
 
 - **[Causally De-duplicated On-Policy Distillation](https://arxiv.org/abs/2612.08461)**  

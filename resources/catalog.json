@@ -12228,8 +12228,10 @@
       "mechanism": "direct_opd",
       "description": "ECOS studies how extrapolating the teaching reward can concentrate the policy too quickly.",
       "objective": "Calibrate reward extrapolation to maintain exploration during distillation.",
-      "code_urls": [],
-      "code_status": "No repository listed",
+      "code_urls": [
+        "https://github.com/AMAP-ML/ECOS"
+      ],
+      "code_status": "Official implementation",
       "source_version": "2612.09310v1",
       "latest_version": "2612.09310v1"
     },

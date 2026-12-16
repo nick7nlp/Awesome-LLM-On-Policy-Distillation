@@ -12,6 +12,7 @@ Updated 2026-12-15. Implementations and resources associated with papers in the 
 | [Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation](https://arxiv.org/abs/2612.11322) | [Jmh0527/Not-All-Teachers-Are-Reachable](https://github.com/Jmh0527/Not-All-Teachers-Are-Reachable) |
 | [Meta-Learning for Token-level Visual Evidence Selection in On-Policy Self-Distillation](https://arxiv.org/abs/2612.10933) | [ECNU-RAIL/TROVE](https://github.com/ECNU-RAIL/TROVE) |
 | [LinkEdit: Linking Edited Facts with Internal Beliefs for Knowledge Editing](https://arxiv.org/abs/2612.09853) | [WeiWu2025/LinkEdit](https://github.com/WeiWu2025/LinkEdit) |
+| [ECOS: Exploration-Calibrated On-Policy Self-Distillation](https://arxiv.org/abs/2612.09310) | [AMAP-ML/ECOS](https://github.com/AMAP-ML/ECOS) |
 | [Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning](https://arxiv.org/abs/2612.08430) | [RicharMd/TRSD](https://github.com/RicharMd/TRSD) |
 | [CoFE: Advancing Visual Document Understanding with Coarse-plus-Fine Encoding in Multimodal Large Language Models](https://arxiv.org/abs/2612.08174) | [Xigmoid/CoFE](https://github.com/Xigmoid/CoFE) |
 | [Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts](https://arxiv.org/abs/2612.07748) | [dwe-lab/DWC](https://github.com/dwe-lab/DWC) |
