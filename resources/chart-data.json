@@ -1,113 +1,113 @@
 {
   "schema_version": 1,
-  "catalog_updated_on": "2026-12-07",
-  "catalog_sha256": "471f499730b27c9592adf574faa8ce731a1c8d090d6b2b596b6cc8ca5c7253b1",
+  "catalog_updated_on": "2026-12-15",
+  "catalog_sha256": "30dc6fdf9a1c85f535fe6610ccea83d632797dfa17877b1bbcda0c4103ebb6d3",
   "source": "catalog.json",
-  "total_entries": 402,
+  "total_entries": 464,
   "counting_unit": "One unique catalog entry; one home topic and one role per entry.",
   "role_note": "Roles describe a paper's place in the collection, not mathematical loss classes.",
   "topics": [
     {
       "key": "4",
       "label": "Objectives and update rules",
-      "count": 67,
-      "percent": 16.6667
+      "count": 71,
+      "percent": 15.3017
     },
     {
       "key": "5",
       "label": "Teacher and supervision construction",
-      "count": 115,
-      "percent": 28.607
+      "count": 136,
+      "percent": 29.3103
     },
     {
       "key": "6",
       "label": "Data and training dynamics",
-      "count": 75,
-      "percent": 18.6567
+      "count": 79,
+      "percent": 17.0259
     },
     {
       "key": "7",
       "label": "Agentic and multi-turn distillation",
-      "count": 47,
-      "percent": 11.6915
+      "count": 54,
+      "percent": 11.6379
     },
     {
       "key": "8",
       "label": "Mechanisms, failures, and evaluation",
-      "count": 52,
-      "percent": 12.9353
+      "count": 64,
+      "percent": 13.7931
     },
     {
       "key": "9",
       "label": "Applications and systems",
-      "count": 26,
-      "percent": 6.4677
+      "count": 40,
+      "percent": 8.6207
     },
     {
       "key": "background",
       "label": "Foundations and related background",
       "count": 20,
-      "percent": 4.9751
+      "percent": 4.3103
     }
   ],
   "roles": [
     {
       "key": "direct_opd",
       "label": "Direct OPD",
-      "count": 177,
-      "percent": 44.0299
+      "count": 226,
+      "percent": 48.7069
     },
     {
       "key": "hybrid_opd",
       "label": "Hybrid OPD",
       "count": 128,
-      "percent": 31.8408
+      "percent": 27.5862
     },
     {
       "key": "analysis",
       "label": "Analysis",
-      "count": 58,
-      "percent": 14.4279
+      "count": 71,
+      "percent": 15.3017
     },
     {
       "key": "background",
       "label": "Background",
       "count": 19,
-      "percent": 4.7264
+      "percent": 4.0948
     },
     {
       "key": "teacher_mediated_rl",
       "label": "Teacher-mediated RL",
       "count": 8,
-      "percent": 1.99
+      "percent": 1.7241
     },
     {
       "key": "application",
       "label": "Application / system report",
-      "count": 9,
-      "percent": 2.2388
+      "count": 7,
+      "percent": 1.5086
     },
     {
       "key": "offline_distillation",
       "label": "Offline comparator",
-      "count": 2,
-      "percent": 0.4975
+      "count": 3,
+      "percent": 0.6466
     },
     {
       "key": "interactive_imitation",
       "label": "Interactive imitation",
-      "count": 1,
-      "percent": 0.2488
+      "count": 2,
+      "percent": 0.431
     }
   ],
   "timeline": {
     "date_field": "submitted",
     "date_meaning": "First public release; not the date added to this collection.",
     "scope": "Entries in this collection, including foundations and related background.",
-    "latest_first_release": "2026-11-25",
+    "latest_first_release": "2026-12-11",
     "year": 2026,
-    "entries_in_year": 362,
-    "entries_before_year": 40,
+    "entries_in_year": 426,
+    "entries_before_year": 38,
     "annual": [
       {
         "year": 2010,
@@ -135,11 +135,11 @@
       },
       {
         "year": 2025,
-        "count": 18
+        "count": 16
       },
       {
         "year": 2026,
-        "count": 362
+        "count": 426
       }
     ],
     "monthly": [
@@ -150,7 +150,7 @@
       },
       {
         "month": "2026-02",
-        "count": 10,
+        "count": 9,
         "calendar_month_complete": true
       },
       {
@@ -160,27 +160,27 @@
       },
       {
         "month": "2026-04",
-        "count": 20,
+        "count": 19,
         "calendar_month_complete": true
       },
       {
         "month": "2026-05",
-        "count": 75,
+        "count": 74,
         "calendar_month_complete": true
       },
       {
         "month": "2026-06",
-        "count": 40,
+        "count": 38,
         "calendar_month_complete": true
       },
       {
         "month": "2026-07",
-        "count": 34,
+        "count": 32,
         "calendar_month_complete": true
       },
       {
         "month": "2026-08",
-        "count": 43,
+        "count": 39,
         "calendar_month_complete": true
       },
       {
@@ -190,17 +190,17 @@
       },
       {
         "month": "2026-10",
-        "count": 42,
+        "count": 40,
         "calendar_month_complete": true
       },
       {
         "month": "2026-11",
-        "count": 35,
+        "count": 55,
         "calendar_month_complete": true
       },
       {
         "month": "2026-12",
-        "count": 0,
+        "count": 57,
         "calendar_month_complete": false
       }
     ],
