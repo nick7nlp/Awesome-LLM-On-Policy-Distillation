@@ -2,10 +2,11 @@
 
 [Catalog](../README.md) · [Contributing](../CONTRIBUTING.md)
 
-Updated 2026-12-15. Implementations and resources associated with papers in the catalog. Unofficial reproductions are identified explicitly. Features and release completeness vary by repository.
+Updated 2026-12-23. Implementations and resources associated with papers in the catalog. Unofficial reproductions are identified explicitly. Features and release completeness vary by repository.
 
 | Paper | Repository |
 |---|---|
+| [Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation](https://arxiv.org/abs/2612.36522) | [aim-uofa/MOPD-Bench](https://github.com/aim-uofa/MOPD-Bench) |
 | [MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation](https://arxiv.org/abs/2612.17933) | [jimmylihui/MinCPSD](https://github.com/jimmylihui/MinCPSD) |
 | [The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient](https://arxiv.org/abs/2612.17722) | [MasterZhou1/posttrain-arithmetic](https://github.com/MasterZhou1/posttrain-arithmetic) |
 | [StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](https://arxiv.org/abs/2612.11333) | [Alexios-hub/StreamAPD](https://github.com/Alexios-hub/StreamAPD) |

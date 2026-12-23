@@ -15,7 +15,7 @@
   <a href="https://arxiv.org/abs/2604.00626"><strong>Read the survey</strong></a> &nbsp;·&nbsp; <a href="https://nick7nlp.github.io/OPDHub/"><strong>Explore OPDHub ↗</strong></a> &nbsp;·&nbsp; <a href="#browse-the-literature">Browse papers</a> &nbsp;·&nbsp; <a href="#citation">Cite</a>
 </p>
 
-<p align="center"><sub>464 entries · 155 with code · Updated&nbsp;2026&#8209;12&#8209;15</sub></p>
+<p align="center"><sub>465 entries · 156 with code · Updated&nbsp;2026&#8209;12&#8209;23</sub></p>
 
 A reading companion to **[A Survey of On-Policy Distillation for Large Language Models](https://arxiv.org/abs/2604.00626)**.
 
@@ -1470,9 +1470,13 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 
 <a id="mechanisms-failures-and-evaluation"></a>
 
-<details><summary><strong>Mechanisms, failures, and evaluation</strong>&nbsp;·&nbsp;64</summary>
+<details><summary><strong>Mechanisms, failures, and evaluation</strong>&nbsp;·&nbsp;65</summary>
 
 *What transfers, what fails, and why?*
+
+- **[Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation](https://arxiv.org/abs/2612.36522)**  
+  <sub>2026-12-22 · Analysis · [Code](https://github.com/aim-uofa/MOPD-Bench)</sub>  
+  MOPD-Bench evaluates ten single-teacher-adapted and dedicated multi-teacher OPD objectives consolidating six frozen GRPO domain specialists on trajectories sampled by Qwen3.5 (2B, 4B, 9B) students across math, coding, instruction following, ALFWorld, WebShop, and Search-QA. Across 14 benchmarks and 450 checkpoint evaluations, standard OPD baselines nearly match the in-domain teacher composite on single-turn tasks while methods differ markedly in convergence speed, routing compute overhead, and multi-turn agentic stability.
 
 - **[The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient](https://arxiv.org/abs/2612.17722)**  
   <sub>2026-12-10 · Analysis · [Code](https://github.com/MasterZhou1/posttrain-arithmetic)</sub>  

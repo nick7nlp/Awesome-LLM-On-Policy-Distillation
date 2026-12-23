@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-23",
   "coverage_through": "2026-12",
   "description": "A reading collection of language-model distillation methods, analyses, applications, and related foundations.",
   "papers": [
@@ -13355,6 +13355,37 @@
       "code_status": "Official implementation",
       "source_version": "2612.17933v1",
       "latest_version": "2612.17933v1"
+    },
+    {
+      "paper_id": "2612.36522",
+      "arxiv_id": "2612.36522",
+      "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+      "authors": [
+        "Zhong, Linhao",
+        "Zheng, Huanyi",
+        "Li, Liyang",
+        "Wang, Xuehao",
+        "Shi, Duochao",
+        "Zhang, Haokai",
+        "Shu, Jiuhe",
+        "Li, Xiaoman",
+        "Chen, Hao",
+        "Chen, Jingdong",
+        "Shen, Chunhua"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-22",
+      "paper_url": "https://arxiv.org/abs/2612.36522",
+      "description": "MOPD-Bench evaluates ten single-teacher-adapted and dedicated multi-teacher OPD objectives consolidating six frozen GRPO domain specialists on trajectories sampled by Qwen3.5 (2B, 4B, 9B) students across math, coding, instruction following, ALFWorld, WebShop, and Search-QA. Across 14 benchmarks and 450 checkpoint evaluations, standard OPD baselines nearly match the in-domain teacher composite on single-turn tasks while methods differ markedly in convergence speed, routing compute overhead, and multi-turn agentic stability.",
+      "objective": "Controlled comparison of sampled-token and top-K reverse-KL OPD, single-teacher OPD adaptations (ExOPD, EOPD, AOPD, vOPD), and multi-teacher routing/latent/trust objectives (Latent-MOPD, MOPD-Router, TrustMOPD) on student-generated trajectories.",
+      "mechanism": "analysis",
+      "home": "8",
+      "code_urls": [
+        "https://github.com/aim-uofa/MOPD-Bench"
+      ],
+      "code_status": "Official repository verified",
+      "source_version": "[Submitted on 22 Dec 2026]",
+      "latest_version": "2612.36522v1"
     }
   ]
 }
