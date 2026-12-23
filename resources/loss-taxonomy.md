@@ -6,6 +6,7 @@ Descriptions below distinguish targets, gradients and sampling. A paper can use 
 
 | Paper | Objective or feedback | Role |
 |---|---|---|
+| [Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation](https://arxiv.org/abs/2612.36522) | Controlled comparison of sampled-token and top-K reverse-KL OPD, single-teacher OPD adaptations (ExOPD, EOPD, AOPD, vOPD), and multi-teacher routing/latent/trust objectives (Latent-MOPD, MOPD-Router, TrustMOPD) on student-generated trajectories. | Analysis |
 | [MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation](https://arxiv.org/abs/2612.17933) | Distill hint-conditioned predictions on unassisted student prefixes. | Direct OPD |
 | [The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient](https://arxiv.org/abs/2612.17722) | Compare transplantation of OPD and RLVR updates across checkpoints. | Analysis |
 | [Learning How to Ask: Closing the User Information Gap through Multi-Turn Interactions](https://arxiv.org/abs/2612.17625) | Condition self-supervision on private user information and the interaction history. | Direct OPD |

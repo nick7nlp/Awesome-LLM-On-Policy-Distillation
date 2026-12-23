@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "catalog_updated_on": "2026-12-15",
-  "catalog_sha256": "30dc6fdf9a1c85f535fe6610ccea83d632797dfa17877b1bbcda0c4103ebb6d3",
+  "catalog_updated_on": "2026-12-23",
+  "catalog_sha256": "ad34eafd4781d52f8365a99ffc0359d279256a6ade30ec51f91940f2c1e746c9",
   "source": "catalog.json",
-  "total_entries": 464,
+  "total_entries": 465,
   "counting_unit": "One unique catalog entry; one home topic and one role per entry.",
   "role_note": "Roles describe a paper's place in the collection, not mathematical loss classes.",
   "topics": [
@@ -11,43 +11,43 @@
       "key": "4",
       "label": "Objectives and update rules",
       "count": 71,
-      "percent": 15.3017
+      "percent": 15.2688
     },
     {
       "key": "5",
       "label": "Teacher and supervision construction",
       "count": 136,
-      "percent": 29.3103
+      "percent": 29.2473
     },
     {
       "key": "6",
       "label": "Data and training dynamics",
       "count": 79,
-      "percent": 17.0259
+      "percent": 16.9892
     },
     {
       "key": "7",
       "label": "Agentic and multi-turn distillation",
       "count": 54,
-      "percent": 11.6379
+      "percent": 11.6129
     },
     {
       "key": "8",
       "label": "Mechanisms, failures, and evaluation",
-      "count": 64,
-      "percent": 13.7931
+      "count": 65,
+      "percent": 13.9785
     },
     {
       "key": "9",
       "label": "Applications and systems",
       "count": 40,
-      "percent": 8.6207
+      "percent": 8.6022
     },
     {
       "key": "background",
       "label": "Foundations and related background",
       "count": 20,
-      "percent": 4.3103
+      "percent": 4.3011
     }
   ],
   "roles": [
@@ -55,58 +55,58 @@
       "key": "direct_opd",
       "label": "Direct OPD",
       "count": 226,
-      "percent": 48.7069
+      "percent": 48.6022
     },
     {
       "key": "hybrid_opd",
       "label": "Hybrid OPD",
       "count": 128,
-      "percent": 27.5862
+      "percent": 27.5269
     },
     {
       "key": "analysis",
       "label": "Analysis",
-      "count": 71,
-      "percent": 15.3017
+      "count": 72,
+      "percent": 15.4839
     },
     {
       "key": "background",
       "label": "Background",
       "count": 19,
-      "percent": 4.0948
+      "percent": 4.086
     },
     {
       "key": "teacher_mediated_rl",
       "label": "Teacher-mediated RL",
       "count": 8,
-      "percent": 1.7241
+      "percent": 1.7204
     },
     {
       "key": "application",
       "label": "Application / system report",
       "count": 7,
-      "percent": 1.5086
+      "percent": 1.5054
     },
     {
       "key": "offline_distillation",
       "label": "Offline comparator",
       "count": 3,
-      "percent": 0.6466
+      "percent": 0.6452
     },
     {
       "key": "interactive_imitation",
       "label": "Interactive imitation",
       "count": 2,
-      "percent": 0.431
+      "percent": 0.4301
     }
   ],
   "timeline": {
     "date_field": "submitted",
     "date_meaning": "First public release; not the date added to this collection.",
     "scope": "Entries in this collection, including foundations and related background.",
-    "latest_first_release": "2026-12-11",
+    "latest_first_release": "2026-12-22",
     "year": 2026,
-    "entries_in_year": 426,
+    "entries_in_year": 427,
     "entries_before_year": 38,
     "annual": [
       {
@@ -139,7 +139,7 @@
       },
       {
         "year": 2026,
-        "count": 426
+        "count": 427
       }
     ],
     "monthly": [
@@ -200,7 +200,7 @@
       },
       {
         "month": "2026-12",
-        "count": 57,
+        "count": 58,
         "calendar_month_complete": false
       }
     ],

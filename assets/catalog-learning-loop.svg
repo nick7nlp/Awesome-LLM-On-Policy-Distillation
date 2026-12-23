@@ -12,7 +12,7 @@
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -108,34 +108,34 @@ L 825.12 298.944
 " clip-path="url(#p280ec39bb9)" style="fill: none; stroke: #d7ded2; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="text_1">
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637165" x="54.432" y="123.443437" transform="rotate(-0 54.432 123.443437)">01</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637165" x="54.432" y="123.297891" transform="rotate(-0 54.432 123.297891)">01</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #294a3d" x="54.432" y="153.162325" transform="rotate(-0 54.432 153.162325)">Student rollout</text>
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #294a3d" x="54.432" y="152.936466" transform="rotate(-0 54.432 152.936466)">Student rollout</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #637165" transform="translate(54.432 176.799837)">Generate a response</text>
-    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #637165" transform="translate(54.432 191.709288)">with the current student.</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #637165" transform="translate(54.432 175.749516)">Generate a response</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #637165" transform="translate(54.432 193.657688)">with the current student.</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637165" x="348.192" y="123.443437" transform="rotate(-0 348.192 123.443437)">02</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637165" x="348.192" y="123.297891" transform="rotate(-0 348.192 123.297891)">02</text>
    </g>
    <g id="text_5">
-    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #294a3d" x="348.192" y="153.162325" transform="rotate(-0 348.192 153.162325)">Teacher feedback</text>
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #294a3d" x="348.192" y="152.936466" transform="rotate(-0 348.192 152.936466)">Teacher feedback</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #637165" transform="translate(348.192 176.799837)">Predict next-token distributions</text>
-    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #637165" transform="translate(348.192 191.709288)">on those same prefixes.</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #637165" transform="translate(348.192 176.827687)">Predict next-token distributions</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #637165" transform="translate(348.192 192.669562)">on those same prefixes.</text>
    </g>
    <g id="text_7">
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637165" x="641.952" y="123.443437" transform="rotate(-0 641.952 123.443437)">03</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637165" x="641.952" y="123.297891" transform="rotate(-0 641.952 123.297891)">03</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #294a3d" x="641.952" y="153.162325" transform="rotate(-0 641.952 153.162325)">Student update</text>
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #294a3d" x="641.952" y="152.936466" transform="rotate(-0 641.952 152.936466)">Student update</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #637165" transform="translate(641.952 176.799837)">Match student predictions</text>
-    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #637165" transform="translate(641.952 191.709288)">to the teacher's soft targets.</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #637165" transform="translate(641.952 175.839562)">Match student predictions</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #637165" transform="translate(641.952 192.669562)">to the teacher's soft targets.</text>
    </g>
    <g id="text_10">
     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #637165" x="285.12" y="142.3872" transform="rotate(-0 285.12 142.3872)">Visited prefixes</text>
@@ -147,10 +147,10 @@ L 825.12 298.944
     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #294a3d" x="432" y="267.84" transform="rotate(-0 432 267.84)">Repeat with the updated student</text>
    </g>
    <g id="text_13">
-    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637165" x="38.88" y="319.882206" transform="rotate(-0 38.88 319.882206)">The teacher supplies targets; the optimizer computes the update. Teacher predictions can be imperfect.</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637165" x="38.88" y="319.728945" transform="rotate(-0 38.88 319.728945)">The teacher supplies targets; the optimizer computes the update. Teacher predictions can be imperfect.</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637165" x="38.88" y="336.125406" transform="rotate(-0 38.88 336.125406)">Other OPD methods can use different losses, feedback, or mixtures of trajectories.</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637165" x="38.88" y="335.972145" transform="rotate(-0 38.88 335.972145)">Other OPD methods can use different losses, feedback, or mixtures of trajectories.</text>
    </g>
   </g>
   <g id="text_15">
