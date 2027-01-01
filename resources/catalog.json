@@ -4615,8 +4615,10 @@
       "objective": "Token-distribution matching on student-sampled replies: symmetric Jensen–Shannon loss with reliability weighting for middle turns, reverse KL for answer and full-view branches; gradients pass only through the student.",
       "mechanism": "direct_opd",
       "home": "7",
-      "code_urls": [],
-      "code_status": "No repository listed",
+      "code_urls": [
+        "https://github.com/Chihaya-Anon-chan/MAIGO"
+      ],
+      "code_status": "linked",
       "source_version": "[Submitted on 26 May 2026 ( v1 ), last revised 30 Aug 2026 (this version, v2)]",
       "latest_version": "2605.27186v2"
     },

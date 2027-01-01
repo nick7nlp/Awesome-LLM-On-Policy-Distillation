@@ -15,7 +15,7 @@
   <a href="https://arxiv.org/abs/2604.00626"><strong>Read the survey</strong></a> &nbsp;·&nbsp; <a href="https://nick7nlp.github.io/OPDHub/"><strong>Explore OPDHub ↗</strong></a> &nbsp;·&nbsp; <a href="#browse-the-literature">Browse papers</a> &nbsp;·&nbsp; <a href="#citation">Cite</a>
 </p>
 
-<p align="center"><sub>464 entries · 155 with code · Updated&nbsp;2026&#8209;12&#8209;15</sub></p>
+<p align="center"><sub>464 entries · 156 with code · Updated&nbsp;2026&#8209;12&#8209;15</sub></p>
 
 A reading companion to **[A Survey of On-Policy Distillation for Large Language Models](https://arxiv.org/abs/2604.00626)**.
 
@@ -1411,7 +1411,7 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
   GAPD adds gold-action-conditioned teacher feedback to student knowledge-base trajectories. Its complete pipeline improves the reported outcome-only baseline; the separate contribution of action alignment and equivalent-state filtering remains unresolved.
 
 - **[MAIGO: Mitigating Lost-in-Conversation with History-Cleaned On-Policy Self-Distillation](https://arxiv.org/abs/2605.27186)**  
-  <sub>2026-05-26 · Direct OPD</sub>  
+  <sub>2026-05-26 · Direct OPD · [Code](https://github.com/Chihaya-Anon-chan/MAIGO)</sub>  
   MAIGO trains on the student's self-conditioned, multi-turn dialogue rollouts while an EMA self-reference scores middle replies without prior assistant messages and final answers using the completed user-side task view. A separate full-view branch preserves complete-prompt behavior; evaluation is limited to paired-view tasks.
 
 - **[Unlocking Proactivity in Task-Oriented Dialogue](https://arxiv.org/abs/2605.22240)**  
